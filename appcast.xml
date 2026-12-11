@@ -6,15 +6,15 @@
     <description>Most recent updates for UrlCut for macOS.</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.36</title>
-      <pubDate>Thu, 26 Nov 2026 17:44:38 +0900</pubDate>
+      <title>Version 1.0.37</title>
+      <pubDate>Sat, 12 Dec 2026 00:39:49 +0900</pubDate>
       <sparkle:releaseNotesLink>https://raw.githubusercontent.com/kklyoon/UrlCutmacOS/main/RELEASE_NOTES.md</sparkle:releaseNotesLink>
       <enclosure
-        url="https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.36/UrlCut.dmg"
-        sparkle:version="26112602"
-        sparkle:shortVersionString="1.0.36"
+        url="https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.37/UrlCut.dmg"
+        sparkle:version="26121201"
+        sparkle:shortVersionString="1.0.37"
         sparkle:os="macos"
-        length="29904603"
+        length="29635200"
         
         type="application/octet-stream" />
     </item>

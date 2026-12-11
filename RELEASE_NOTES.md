@@ -1,4 +1,3 @@
-- LinkCard 썸네일 캐시 이미지 프로바이더 적용 및 선제 캐싱 연동
-- 링크 삭제·수정·초기화 및 앱 시작 시 썸네일 캐시 생명주기 연동
-- 링크별 썸네일 로컬 디스크·메모리 캐시 서비스 구현
-- LinkCard 수정·삭제 버튼 터치 영역 확대 및 썸네일 크기·정렬 맞춤
+- 유튜브 visionOS/iOS Producer 폴백 및 적응형 MP4·AAC 분리 다운로드 병합 수정
+- fMP4 헤더 duration 정규화·네이티브 병합 저장 API 및 유튜브 live/embed ID 추출 지원
+- Android/iOS/macOS 무손실 MP4 병합 저장(muxAndSaveVideo) 네이티브 채널 구현
