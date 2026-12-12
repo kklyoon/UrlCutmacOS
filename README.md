@@ -9,7 +9,7 @@ UrlCut macOS 공식 배포 및 OTA(Sparkle) 피드 저장소입니다.
 
 ## 📥 다운로드 (Download)
 
-- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.0.37)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.37/UrlCut.dmg)
+- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.0.38)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.38/UrlCut.dmg)
 - **전체 릴리즈 목록**: [GitHub Releases](https://github.com/kklyoon/UrlCutmacOS/releases)
 
 ---
@@ -36,9 +36,7 @@ UrlCut macOS 앱은 **Sparkle** 프레임워크 기반 OTA 자동 업데이트�
 
 ---
 
-## 📝 최신 변경 사항 (v1.0.37)
+## 📝 최신 변경 사항 (v1.0.38)
 
-- 유튜브 visionOS/iOS Producer 폴백 및 적응형 MP4·AAC 분리 다운로드 병합 수정
-- fMP4 헤더 duration 정규화·네이티브 병합 저장 API 및 유튜브 live/embed ID 추출 지원
-- Android/iOS/macOS 무손실 MP4 병합 저장(muxAndSaveVideo) 네이티브 채널 구현
+- 안정성 및 배포 품질을 점검했습니다.
 

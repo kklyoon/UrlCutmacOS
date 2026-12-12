@@ -1,3 +1,1 @@
-- 유튜브 visionOS/iOS Producer 폴백 및 적응형 MP4·AAC 분리 다운로드 병합 수정
-- fMP4 헤더 duration 정규화·네이티브 병합 저장 API 및 유튜브 live/embed ID 추출 지원
-- Android/iOS/macOS 무손실 MP4 병합 저장(muxAndSaveVideo) 네이티브 채널 구현
+- 안정성 및 배포 품질을 점검했습니다.
