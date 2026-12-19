@@ -9,7 +9,7 @@ UrlCut macOS 공식 배포 및 OTA(Sparkle) 피드 저장소입니다.
 
 ## 📥 다운로드 (Download)
 
-- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.0.39)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.39/UrlCut.dmg)
+- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.0.40)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.0.40/UrlCut.dmg)
 - **전체 릴리즈 목록**: [GitHub Releases](https://github.com/kklyoon/UrlCutmacOS/releases)
 
 ---
@@ -36,8 +36,12 @@ UrlCut macOS 앱은 **Sparkle** 프레임워크 기반 OTA 자동 업데이트�
 
 ---
 
-## 📝 최신 변경 사항 (v1.0.39)
+## 📝 최신 변경 사항 (v1.0.40)
 
-- 설정 화면에서 기기 동기화 중 화면을 이동할 때 발생하던 오류를 수정했습니다.
-- iOS 백그라운드 전환 및 복귀 시 기기 동기화 연결이 비정상 종료되던 문제를 수정했습니다.
+- 대시보드, 설정, 링크 카드 및 입력 다이얼로그 UX 디자인을 개편했습니다.
+- 링크 상단 고정(Pin), 정렬/플랫폼 필터, 폴더 이름 변경 및 삭제 실행 취소(Undo) 기능을 추가했습니다.
+- 클립보드 URL 분석 배너와 링크 카드의 도메인·경로 요약 표시를 개선했습니다.
+- 시스템 설정 연동을 포함한 3단 테마 모드 및 다크 모드 화면 대비를 개선했습니다.
+- iOS Share Extension UI 및 폴더블·대화면을 위한 네이티브 툴바를 개선했습니다.
+- 2열 그리드에서 긴 이모지 제목 오버플로우가 발생하던 문제와 카드 하단 액션 바 정렬을 수정했습니다.
 
