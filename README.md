@@ -9,7 +9,7 @@ UrlCut macOS 공식 배포 및 OTA(Sparkle) 피드 저장소입니다.
 
 ## 📥 다운로드 (Download)
 
-- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.1.2)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.1.2/UrlCut.dmg)
+- **최신 릴리즈 다운로드**: [UrlCut.dmg (v1.1.3)](https://github.com/kklyoon/UrlCutmacOS/releases/download/v1.1.3/UrlCut.dmg)
 - **전체 릴리즈 목록**: [GitHub Releases](https://github.com/kklyoon/UrlCutmacOS/releases)
 
 ---
@@ -36,8 +36,7 @@ UrlCut macOS 앱은 **Sparkle** 프레임워크 기반 OTA 자동 업데이트�
 
 ---
 
-## 📝 최신 변경 사항 (v1.1.2)
+## 📝 최신 변경 사항 (v1.1.3)
 
-- 앱을 처음 사용하는 사용자를 위한 4단계 사용법 튜토리얼(온보딩)을 추가했습니다.
-- 설정 화면의 지원 및 정보 메뉴에 '사용법 다시 보기' 항목을 추가했습니다.
+- 이미 저장된 URL을 다시 입력하거나 공유할 때 기존 폴더와 주소를 안내하고 중복 저장 여부를 선택할 수 있는 확인 팝업을 추가했습니다.
 
